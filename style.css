@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Orbitron', sans-serif;
+}
+
+
+.conteiner-geral {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+
+.lado-esquerdo {
+    flex: 1;
+    background-image: url(./assets/space.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.lado-direito {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0B1231 0%, #1B1F4A 100%);
+    color: white;
+}
+
+
+.cep {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.cep h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+
+.input {
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.input:focus {
+    outline: none;
+    border-color: #4C8DFF;
+    box-shadow: 0 0 10px rgba(76, 141, 255, 0.5);
+}
+
+
+button {
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3E5BF5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2E46C3;
+    transform: translateY(-2px);
+}

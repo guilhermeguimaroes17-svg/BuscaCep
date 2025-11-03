@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+   
+
+    <title>Busca CEP</title>
+</head>
+
+<body>
+    <main>
+        <div class="conteiner-geral">
+            <div class="lado-esquerdo"></div>
+
+            <div class="lado-direito">
+                <div class="cep">
+                    <h1>Informe o CEP</h1>
+
+                    <input type="text" id="cep" placeholder="Digite o CEP" class="input">
+                    <input type="text" id="estado" placeholder="Estado" class="input" disabled>
+                    <input type="text" id="cidade" placeholder="Cidade" class="input" disabled>
+                    <input type="text" id="bairro" placeholder="Bairro" class="input" disabled>
+                    <input type="text" id="endereco" placeholder="Endereço" class="input" disabled>
+
+                    <button type="submit" id="btn" onclick="capturarDado()">Pesquisar</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
